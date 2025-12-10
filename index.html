@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup/Login with OTP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Auth System</h1>
+
+    <!-- Signup -->
+    <div id="signup">
+      <h2>Signup</h2>
+      <input id="signupName" placeholder="Name">
+      <input id="signupPhone" placeholder="Phone Number (+91...)">
+      <input id="signupPass" type="password" placeholder="Password">
+      <button onclick="signup()">Signup</button>
+    </div>
+
+    <!-- Login -->
+    <div id="login">
+      <h2>Login</h2>
+      <input id="loginPhone" placeholder="Phone Number">
+      <input id="loginPass" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- OTP Verification -->
+    <div id="otpSection" style="display:none;">
+      <h2>Enter OTP</h2>
+      <input id="otpInput" placeholder="Enter OTP">
+      <button onclick="verifyOTP()">Verify</button>
+    </div>
+
+    <p id="message"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
